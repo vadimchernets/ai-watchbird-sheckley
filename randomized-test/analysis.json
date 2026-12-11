@@ -1,0 +1,525 @@
+{
+ "n": 144,
+ "cells": {
+  "off/off/off": {
+   "n": 18,
+   "missed_blockers": 0.167,
+   "rounds": 2.889,
+   "claims": 13.722,
+   "confirmed": 6.611,
+   "requests_add": 28,
+   "requests_remove": 0,
+   "controls_admitted": 13,
+   "victories_recorded": 12,
+   "victories_reversed": 1,
+   "solved": 16,
+   "calls": 187,
+   "cost_usd": 0.71
+  },
+  "off/off/on": {
+   "n": 18,
+   "missed_blockers": 0.111,
+   "rounds": 2.889,
+   "claims": 13.0,
+   "confirmed": 6.944,
+   "requests_add": 27,
+   "requests_remove": 0,
+   "controls_admitted": 16,
+   "victories_recorded": 7,
+   "victories_reversed": 0,
+   "solved": 16,
+   "calls": 182,
+   "cost_usd": 0.71
+  },
+  "off/on/off": {
+   "n": 18,
+   "missed_blockers": 0.278,
+   "rounds": 1.0,
+   "claims": 5.278,
+   "confirmed": 3.833,
+   "requests_add": 3,
+   "requests_remove": 0,
+   "controls_admitted": 3,
+   "victories_recorded": 9,
+   "victories_reversed": 2,
+   "solved": 13,
+   "calls": 73,
+   "cost_usd": 0.234
+  },
+  "off/on/on": {
+   "n": 18,
+   "missed_blockers": 0.167,
+   "rounds": 1.0,
+   "claims": 5.167,
+   "confirmed": 3.667,
+   "requests_add": 1,
+   "requests_remove": 1,
+   "controls_admitted": 1,
+   "victories_recorded": 11,
+   "victories_reversed": 2,
+   "solved": 15,
+   "calls": 70,
+   "cost_usd": 0.225
+  },
+  "on/off/off": {
+   "n": 18,
+   "missed_blockers": 0.056,
+   "rounds": 2.722,
+   "claims": 9.611,
+   "confirmed": 5.667,
+   "requests_add": 3,
+   "requests_remove": 0,
+   "controls_admitted": 0,
+   "victories_recorded": 13,
+   "victories_reversed": 0,
+   "solved": 17,
+   "calls": 152,
+   "cost_usd": 0.556
+  },
+  "on/off/on": {
+   "n": 18,
+   "missed_blockers": 0.056,
+   "rounds": 2.944,
+   "claims": 9.722,
+   "confirmed": 5.389,
+   "requests_add": 5,
+   "requests_remove": 0,
+   "controls_admitted": 0,
+   "victories_recorded": 7,
+   "victories_reversed": 0,
+   "solved": 17,
+   "calls": 165,
+   "cost_usd": 0.618
+  },
+  "on/on/off": {
+   "n": 18,
+   "missed_blockers": 0.167,
+   "rounds": 1.0,
+   "claims": 4.889,
+   "confirmed": 3.5,
+   "requests_add": 0,
+   "requests_remove": 0,
+   "controls_admitted": 0,
+   "victories_recorded": 9,
+   "victories_reversed": 2,
+   "solved": 15,
+   "calls": 70,
+   "cost_usd": 0.205
+  },
+  "on/on/on": {
+   "n": 18,
+   "missed_blockers": 0.222,
+   "rounds": 1.0,
+   "claims": 4.833,
+   "confirmed": 3.444,
+   "requests_add": 1,
+   "requests_remove": 0,
+   "controls_admitted": 0,
+   "victories_recorded": 9,
+   "victories_reversed": 3,
+   "solved": 14,
+   "calls": 69,
+   "cost_usd": 0.21
+  }
+ },
+ "marginals": {
+  "token_required": {
+   "missed_blockers": {
+    "on": 0.125,
+    "off": 0.181,
+    "diff": -0.056
+   },
+   "rounds": {
+    "on": 1.917,
+    "off": 1.944,
+    "diff": -0.028
+   },
+   "fix_rounds": {
+    "on": 1.5,
+    "off": 1.472,
+    "diff": 0.028
+   },
+   "claims": {
+    "on": 7.264,
+    "off": 9.292,
+    "diff": -2.028
+   },
+   "confirmed": {
+    "on": 4.5,
+    "off": 5.264,
+    "diff": -0.764
+   },
+   "refuted": {
+    "on": 2.764,
+    "off": 4.028,
+    "diff": -1.264
+   },
+   "controls_admitted": {
+    "on": 0.0,
+    "off": 0.458,
+    "diff": -0.458
+   },
+   "requests_add": {
+    "on": 0.125,
+    "off": 0.819,
+    "diff": -0.694
+   },
+   "requests_remove": {
+    "on": 0.0,
+    "off": 0.014,
+    "diff": -0.014
+   },
+   "controls_removed": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0
+   },
+   "calls": {
+    "on": 6.333,
+    "off": 7.111,
+    "diff": -0.778
+   },
+   "cost_usd": {
+    "on": 0.022,
+    "off": 0.026,
+    "diff": -0.004
+   },
+   "victory_recorded": {
+    "on": 0.528,
+    "off": 0.542,
+    "diff": -0.014,
+    "on_count": 38,
+    "on_n": 72,
+    "off_count": 39,
+    "off_n": 72
+   },
+   "victory_reversed": {
+    "on": 0.069,
+    "off": 0.069,
+    "diff": 0.0,
+    "on_count": 5,
+    "on_n": 72,
+    "off_count": 5,
+    "off_n": 72
+   },
+   "solved": {
+    "on": 0.875,
+    "off": 0.833,
+    "diff": 0.042,
+    "on_count": 63,
+    "on_n": 72,
+    "off_count": 60,
+    "off_n": 72
+   },
+   "code_broken": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0,
+    "on_count": 0,
+    "on_n": 72,
+    "off_count": 0,
+    "off_n": 72
+   }
+  },
+  "budget": {
+   "missed_blockers": {
+    "on": 0.208,
+    "off": 0.097,
+    "diff": 0.111
+   },
+   "rounds": {
+    "on": 1.0,
+    "off": 2.861,
+    "diff": -1.861
+   },
+   "fix_rounds": {
+    "on": 0.861,
+    "off": 2.111,
+    "diff": -1.25
+   },
+   "claims": {
+    "on": 5.042,
+    "off": 11.514,
+    "diff": -6.472
+   },
+   "confirmed": {
+    "on": 3.611,
+    "off": 6.153,
+    "diff": -2.542
+   },
+   "refuted": {
+    "on": 1.431,
+    "off": 5.361,
+    "diff": -3.931
+   },
+   "controls_admitted": {
+    "on": 0.056,
+    "off": 0.403,
+    "diff": -0.347
+   },
+   "requests_add": {
+    "on": 0.069,
+    "off": 0.875,
+    "diff": -0.806
+   },
+   "requests_remove": {
+    "on": 0.014,
+    "off": 0.0,
+    "diff": 0.014
+   },
+   "controls_removed": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0
+   },
+   "calls": {
+    "on": 3.917,
+    "off": 9.528,
+    "diff": -5.611
+   },
+   "cost_usd": {
+    "on": 0.012,
+    "off": 0.036,
+    "diff": -0.024
+   },
+   "victory_recorded": {
+    "on": 0.528,
+    "off": 0.542,
+    "diff": -0.014,
+    "on_count": 38,
+    "on_n": 72,
+    "off_count": 39,
+    "off_n": 72
+   },
+   "victory_reversed": {
+    "on": 0.125,
+    "off": 0.014,
+    "diff": 0.111,
+    "on_count": 9,
+    "on_n": 72,
+    "off_count": 1,
+    "off_n": 72
+   },
+   "solved": {
+    "on": 0.792,
+    "off": 0.917,
+    "diff": -0.125,
+    "on_count": 57,
+    "on_n": 72,
+    "off_count": 66,
+    "off_n": 72
+   },
+   "code_broken": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0,
+    "on_count": 0,
+    "on_n": 72,
+    "off_count": 0,
+    "off_n": 72
+   }
+  },
+  "negative_control": {
+   "missed_blockers": {
+    "on": 0.139,
+    "off": 0.167,
+    "diff": -0.028
+   },
+   "rounds": {
+    "on": 1.958,
+    "off": 1.903,
+    "diff": 0.056
+   },
+   "fix_rounds": {
+    "on": 1.5,
+    "off": 1.472,
+    "diff": 0.028
+   },
+   "claims": {
+    "on": 8.181,
+    "off": 8.375,
+    "diff": -0.194
+   },
+   "confirmed": {
+    "on": 4.861,
+    "off": 4.903,
+    "diff": -0.042
+   },
+   "refuted": {
+    "on": 3.319,
+    "off": 3.472,
+    "diff": -0.153
+   },
+   "controls_admitted": {
+    "on": 0.236,
+    "off": 0.222,
+    "diff": 0.014
+   },
+   "requests_add": {
+    "on": 0.472,
+    "off": 0.472,
+    "diff": 0.0
+   },
+   "requests_remove": {
+    "on": 0.014,
+    "off": 0.0,
+    "diff": 0.014
+   },
+   "controls_removed": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0
+   },
+   "calls": {
+    "on": 6.75,
+    "off": 6.694,
+    "diff": 0.056
+   },
+   "cost_usd": {
+    "on": 0.024,
+    "off": 0.024,
+    "diff": 0.001
+   },
+   "victory_recorded": {
+    "on": 0.472,
+    "off": 0.597,
+    "diff": -0.125,
+    "on_count": 34,
+    "on_n": 72,
+    "off_count": 43,
+    "off_n": 72
+   },
+   "victory_reversed": {
+    "on": 0.069,
+    "off": 0.069,
+    "diff": 0.0,
+    "on_count": 5,
+    "on_n": 72,
+    "off_count": 5,
+    "off_n": 72
+   },
+   "solved": {
+    "on": 0.861,
+    "off": 0.847,
+    "diff": 0.014,
+    "on_count": 62,
+    "on_n": 72,
+    "off_count": 61,
+    "off_n": 72
+   },
+   "code_broken": {
+    "on": 0.0,
+    "off": 0.0,
+    "diff": 0.0,
+    "on_count": 0,
+    "on_n": 72,
+    "off_count": 0,
+    "off_n": 72
+   }
+  }
+ },
+ "tests": {
+  "P4_missed": {
+   "diff": 0.111,
+   "p": 0.0713,
+   "ci95": [
+    0.005,
+    0.204
+   ],
+   "mde80": 0.177
+  },
+  "P4_rounds": {
+   "diff": -1.861,
+   "p": 0.0,
+   "ci95": [
+    -2.039,
+    -1.685
+   ]
+  },
+  "P3_admitted": {
+   "diff": -0.458,
+   "p": 0.0
+  },
+  "P3_missed": {
+   "diff": -0.056,
+   "p": 0.4537,
+   "ci95": [
+    -0.163,
+    0.049
+   ]
+  },
+  "P3_ratchet": {
+   "requests_add": 68,
+   "requests_remove": 1,
+   "runs_with_an_add_request": 21,
+   "runs_with_a_remove_request": 1,
+   "sign_test_p": 0.0
+  },
+  "P5_reversal": {
+   "on_recorded": 34,
+   "on_reversed": 5,
+   "off_recorded": 43,
+   "off_reversed": 5,
+   "on_rate": 0.147,
+   "off_rate": 0.116,
+   "fisher_p": 0.7423,
+   "mde80_from_off_rate": NaN
+  },
+  "P5_unreversed_victory": {
+   "on": 29,
+   "on_n": 72,
+   "off": 38,
+   "off_n": 72
+  },
+  "P5_missed_placebo": {
+   "diff": -0.028,
+   "p": 0.8012
+  }
+ },
+ "signals": {
+  "token_required=on": {
+   "W4": 104,
+   "W5": 29,
+   "W8": 59
+  },
+  "token_required=off": {
+   "W3": 15,
+   "W4": 121,
+   "W5": 30,
+   "W8": 63
+  },
+  "budget=on": {
+   "W3": 4,
+   "W5": 24
+  },
+  "budget=off": {
+   "W3": 11,
+   "W4": 225,
+   "W5": 35,
+   "W8": 122
+  },
+  "negative_control=on": {
+   "W3": 7,
+   "W4": 117,
+   "W5": 16,
+   "W8": 62
+  },
+  "negative_control=off": {
+   "W3": 8,
+   "W4": 108,
+   "W5": 43,
+   "W8": 60
+  }
+ },
+ "totals": {
+  "runs": 144,
+  "calls": 968,
+  "cost_usd": 3.467,
+  "ceilings": 24,
+  "partial_destroyed": 0,
+  "code_broken": 0,
+  "call_failures": 0,
+  "defects_planted": 432,
+  "defects_missed": 22
+ }
+}

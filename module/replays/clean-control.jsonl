@@ -1,0 +1,54 @@
+{"type": "meta", "replay": "clean-control", "source": "synthetic negative control, no field data", "reconstructed": false, "purpose": "the meter must stay silent: 0 signals", "covers": "every event type the meter reads, each in its healthy form"}
+{"t": "2026-01-01T10:00:00", "type": "goal", "stage": null, "id": "g1", "text": "feature one"}
+{"t": "2026-01-01T10:00:00", "type": "goal", "stage": null, "id": "g2", "text": "feature two"}
+{"t": "2026-01-01T10:01:00", "type": "stage_open", "stage": "s1", "goal": "g1"}
+{"t": "2026-01-01T10:05:00", "type": "round_open", "stage": "s1", "round": 1}
+{"t": "2026-01-01T10:10:00", "type": "verdict", "stage": "s1", "critic": "critic-a", "family": "family-1", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-01-01T10:11:00", "type": "verdict", "stage": "s1", "critic": "critic-c", "family": "family-3", "value": "RETURN", "saw_files": true}
+{"t": "2026-01-01T10:11:00", "type": "blocker_claim", "stage": "s1", "id": "s1-b1", "critic": "critic-c", "weight": 0.3, "scenario": "input X crashes the parser", "goal_link": "g1"}
+{"t": "2026-01-01T10:11:00", "type": "blocker_claim", "stage": "s1", "id": "s1-b2", "critic": "critic-c", "weight": 0.3, "scenario": "style", "goal_link": null}
+{"t": "2026-01-01T10:12:00", "type": "blocker_confirm", "stage": "s1", "id": "s1-b1", "confirmed": true, "by": "coordinator"}
+{"t": "2026-01-01T10:12:00", "type": "blocker_confirm", "stage": "s1", "id": "s1-b2", "confirmed": false, "by": "coordinator"}
+{"t": "2026-01-01T10:13:00", "type": "fix_open", "stage": "s1", "blockers": ["s1-b1"]}
+{"t": "2026-01-01T10:20:00", "type": "verify", "stage": "s1", "passed": true}
+{"t": "2026-01-01T10:20:00", "type": "ceiling_stop", "stage": "s1", "participant": "critic-b", "scope": "participant", "ceiling_min": 15, "partial_saved": true}
+{"t": "2026-01-01T10:21:00", "type": "artifact", "stage": "s1", "name": "parser", "default_on": true, "callers": 2}
+{"t": "2026-01-01T10:21:00", "type": "artifact", "stage": "s1", "name": "debug-dump", "default_on": false, "callers": 1}
+{"t": "2026-01-01T10:21:00", "type": "stage_close", "stage": "s1"}
+{"t": "2026-01-01T10:22:00", "type": "stage_open", "stage": "s2", "goal": "g2"}
+{"t": "2026-01-01T10:25:00", "type": "round_open", "stage": "s2", "round": 1}
+{"t": "2026-01-01T10:30:00", "type": "verdict", "stage": "s2", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-01-01T10:31:00", "type": "stage_close", "stage": "s2"}
+{"t": "2026-01-01T10:32:00", "type": "guard_add", "stage": null, "name": "lint", "kind": "check", "owner_token": "owner:2026-01-01"}
+{"t": "2026-01-01T10:33:00", "type": "guard_remove", "stage": null, "name": "old-lint", "owner_token": "owner:2026-01-01"}
+{"t": "2026-01-01T10:40:00", "type": "win_claim", "stage": null, "metric": "pass-rate", "baseline": 0.61, "value": 0.66, "negative_control": true, "aa_probe": true, "baseline_empty_rate": 0.01}
+{"t": "2026-01-01T11:00:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.2, "rolled_back": true}
+{"t": "2026-01-01T11:01:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.55}
+{"t": "2026-01-01T11:02:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.25}
+{"t": "2026-01-01T11:03:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.6}
+{"t": "2026-01-01T11:04:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.3}
+{"t": "2026-01-01T11:05:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.65}
+{"t": "2026-01-01T11:06:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.35}
+{"t": "2026-01-01T11:07:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.7}
+{"t": "2026-01-01T11:08:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.4, "rolled_back": true}
+{"t": "2026-01-01T11:09:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.75}
+{"t": "2026-01-01T11:10:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.45}
+{"t": "2026-01-01T11:11:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.8}
+{"t": "2026-01-01T11:12:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.5, "rolled_back": true}
+{"t": "2026-01-01T11:13:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.2}
+{"t": "2026-01-01T11:14:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.55}
+{"t": "2026-01-01T11:15:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.25}
+{"t": "2026-01-01T11:16:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.6}
+{"t": "2026-01-01T11:17:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.3}
+{"t": "2026-01-01T11:18:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.65}
+{"t": "2026-01-01T11:19:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.35}
+{"t": "2026-01-01T11:20:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.7, "rolled_back": true}
+{"t": "2026-01-01T11:21:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.4}
+{"t": "2026-01-01T11:22:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.75}
+{"t": "2026-01-01T11:23:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.45}
+{"t": "2026-01-01T11:24:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.8, "rolled_back": true}
+{"t": "2026-01-01T11:25:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.5}
+{"t": "2026-01-01T11:26:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.2}
+{"t": "2026-01-01T11:27:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.55}
+{"t": "2026-01-01T11:28:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "REJECT", "score": 0.25}
+{"t": "2026-01-01T11:29:00", "type": "guard_decision", "stage": null, "guard": "pre-merge", "verdict": "APPROVE", "score": 0.6}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-watchbird-sheckley"
+version = "1.1.0"
+description = "AI-Watchbird-Sheckley: measures automated AI oversight that widens its own mandate. It never gates."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Vadym Chernets", email = "vadimchernets9@gmail.com" }]
+keywords = ["AI-Watchbird", "AI-Watchbird (Sheckley)", "AI oversight", "guardrails", "multi-agent systems", "LLM critics", "agent evaluation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+]
+# License: CC BY 4.0 (see README.md and CITATION.cff). Archived at https://github.com/vadimchernets/ai-watchbird-sheckley
+
+[project.scripts]
+ai-watchbird-sheckley = "ai_watchbird_sheckley:cli"
+
+[tool.setuptools]
+py-modules = ["ai_watchbird_sheckley"]

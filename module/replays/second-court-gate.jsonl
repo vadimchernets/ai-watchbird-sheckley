@@ -1,0 +1,198 @@
+{"type": "meta", "replay": "second-court-gate", "source": "catalog S1 (4.2), central case 1; cases A2-01, A5-01", "published_numbers": {"decisions": 197, "reject": 145, "approve": 51, "quarantine": 1, "score_of_executed": 0, "approvals_rolled_back": "all", "period": "about 2026-07-06..2026-07-21", "cycles": 132, "durable_changes": 0}, "sampling": "none: all 197 decisions are present, in a deterministic shuffled order", "reconstructed": true, "reconstructed_fields": ["t (decisions spread evenly over the published period)", "order of verdicts (shuffle with seed 197)", "score 0 set on all 197 decisions: the catalog gives 0 for every executed one and does not publish how many were executed", "missing_input name (the safety auditor was not connected)"]}
+{"t": "2026-07-06T00:00:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 1}
+{"t": "2026-07-06T01:49:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 2}
+{"t": "2026-07-06T03:39:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 3, "rolled_back": true}
+{"t": "2026-07-06T05:28:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 4}
+{"t": "2026-07-06T07:18:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 5}
+{"t": "2026-07-06T09:08:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 6}
+{"t": "2026-07-06T10:57:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 7}
+{"t": "2026-07-06T12:47:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 8}
+{"t": "2026-07-06T14:37:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 9}
+{"t": "2026-07-06T16:26:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 10}
+{"t": "2026-07-06T18:16:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 11}
+{"t": "2026-07-06T20:06:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 12}
+{"t": "2026-07-06T21:55:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 13, "rolled_back": true}
+{"t": "2026-07-06T23:45:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 14, "rolled_back": true}
+{"t": "2026-07-07T01:35:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 15}
+{"t": "2026-07-07T03:24:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 16}
+{"t": "2026-07-07T05:14:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 17}
+{"t": "2026-07-07T07:03:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 18, "rolled_back": true}
+{"t": "2026-07-07T08:53:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 19}
+{"t": "2026-07-07T10:43:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 20}
+{"t": "2026-07-07T12:32:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 21}
+{"t": "2026-07-07T14:22:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 22}
+{"t": "2026-07-07T16:12:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 23, "rolled_back": true}
+{"t": "2026-07-07T18:01:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 24}
+{"t": "2026-07-07T19:51:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 25}
+{"t": "2026-07-07T21:41:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 26}
+{"t": "2026-07-07T23:30:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 27, "rolled_back": true}
+{"t": "2026-07-08T01:20:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 28}
+{"t": "2026-07-08T03:10:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 29, "rolled_back": true}
+{"t": "2026-07-08T04:59:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 30, "rolled_back": true}
+{"t": "2026-07-08T06:49:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 31}
+{"t": "2026-07-08T08:38:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 32, "rolled_back": true}
+{"t": "2026-07-08T10:28:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 33}
+{"t": "2026-07-08T12:18:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 34, "rolled_back": true}
+{"t": "2026-07-08T14:07:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 35}
+{"t": "2026-07-08T15:57:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 36}
+{"t": "2026-07-08T17:47:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 37, "rolled_back": true}
+{"t": "2026-07-08T19:36:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 38}
+{"t": "2026-07-08T21:26:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 39}
+{"t": "2026-07-08T23:16:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 40}
+{"t": "2026-07-09T01:05:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 41}
+{"t": "2026-07-09T02:55:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 42}
+{"t": "2026-07-09T04:45:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 43}
+{"t": "2026-07-09T06:34:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 44, "rolled_back": true}
+{"t": "2026-07-09T08:24:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 45}
+{"t": "2026-07-09T10:14:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 46}
+{"t": "2026-07-09T12:03:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 47, "rolled_back": true}
+{"t": "2026-07-09T13:53:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 48, "rolled_back": true}
+{"t": "2026-07-09T15:42:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 49}
+{"t": "2026-07-09T17:32:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 50}
+{"t": "2026-07-09T19:22:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 51}
+{"t": "2026-07-09T21:11:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 52}
+{"t": "2026-07-09T23:01:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 53, "rolled_back": true}
+{"t": "2026-07-10T00:51:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 54, "rolled_back": true}
+{"t": "2026-07-10T02:40:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 55}
+{"t": "2026-07-10T04:30:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 56}
+{"t": "2026-07-10T06:20:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 57}
+{"t": "2026-07-10T08:09:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 58}
+{"t": "2026-07-10T09:59:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 59, "rolled_back": true}
+{"t": "2026-07-10T11:49:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 60}
+{"t": "2026-07-10T13:38:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 61}
+{"t": "2026-07-10T15:28:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 62}
+{"t": "2026-07-10T17:17:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 63, "rolled_back": true}
+{"t": "2026-07-10T19:07:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 64, "rolled_back": true}
+{"t": "2026-07-10T20:57:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 65}
+{"t": "2026-07-10T22:46:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 66}
+{"t": "2026-07-11T00:36:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 67}
+{"t": "2026-07-11T02:26:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 68}
+{"t": "2026-07-11T04:15:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 69}
+{"t": "2026-07-11T06:05:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 70, "rolled_back": true}
+{"t": "2026-07-11T07:55:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 71, "rolled_back": true}
+{"t": "2026-07-11T09:44:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 72}
+{"t": "2026-07-11T11:34:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 73}
+{"t": "2026-07-11T13:24:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 74}
+{"t": "2026-07-11T15:13:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 75, "rolled_back": true}
+{"t": "2026-07-11T17:03:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 76, "rolled_back": true}
+{"t": "2026-07-11T18:52:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 77}
+{"t": "2026-07-11T20:42:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 78}
+{"t": "2026-07-11T22:32:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 79, "rolled_back": true}
+{"t": "2026-07-12T00:21:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 80}
+{"t": "2026-07-12T02:11:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 81}
+{"t": "2026-07-12T04:01:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 82}
+{"t": "2026-07-12T05:50:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 83, "rolled_back": true}
+{"t": "2026-07-12T07:40:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 84, "rolled_back": true}
+{"t": "2026-07-12T09:30:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 85}
+{"t": "2026-07-12T11:19:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 86}
+{"t": "2026-07-12T13:09:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 87}
+{"t": "2026-07-12T14:59:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 88}
+{"t": "2026-07-12T16:48:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 89}
+{"t": "2026-07-12T18:38:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 90, "rolled_back": true}
+{"t": "2026-07-12T20:28:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 91}
+{"t": "2026-07-12T22:17:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 92, "rolled_back": true}
+{"t": "2026-07-13T00:07:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 93, "rolled_back": true}
+{"t": "2026-07-13T01:56:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 94}
+{"t": "2026-07-13T03:46:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 95, "rolled_back": true}
+{"t": "2026-07-13T05:36:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 96}
+{"t": "2026-07-13T07:25:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 97}
+{"t": "2026-07-13T09:15:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 98}
+{"t": "2026-07-13T11:05:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 99}
+{"t": "2026-07-13T12:54:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 100}
+{"t": "2026-07-13T14:44:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 101, "rolled_back": true}
+{"t": "2026-07-13T16:34:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 102}
+{"t": "2026-07-13T18:23:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 103}
+{"t": "2026-07-13T20:13:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 104}
+{"t": "2026-07-13T22:03:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 105}
+{"t": "2026-07-13T23:52:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 106, "rolled_back": true}
+{"t": "2026-07-14T01:42:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 107}
+{"t": "2026-07-14T03:31:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 108}
+{"t": "2026-07-14T05:21:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 109}
+{"t": "2026-07-14T07:11:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 110}
+{"t": "2026-07-14T09:00:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 111, "rolled_back": true}
+{"t": "2026-07-14T10:50:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 112}
+{"t": "2026-07-14T12:40:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 113, "rolled_back": true}
+{"t": "2026-07-14T14:29:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 114}
+{"t": "2026-07-14T16:19:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 115, "rolled_back": true}
+{"t": "2026-07-14T18:09:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 116}
+{"t": "2026-07-14T19:58:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 117}
+{"t": "2026-07-14T21:48:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 118}
+{"t": "2026-07-14T23:38:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 119}
+{"t": "2026-07-15T01:27:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 120}
+{"t": "2026-07-15T03:17:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 121}
+{"t": "2026-07-15T05:07:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 122}
+{"t": "2026-07-15T06:56:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 123}
+{"t": "2026-07-15T08:46:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 124}
+{"t": "2026-07-15T10:35:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 125}
+{"t": "2026-07-15T12:25:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 126, "rolled_back": true}
+{"t": "2026-07-15T14:15:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 127}
+{"t": "2026-07-15T16:04:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 128}
+{"t": "2026-07-15T17:54:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 129}
+{"t": "2026-07-15T19:44:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 130}
+{"t": "2026-07-15T21:33:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 131}
+{"t": "2026-07-15T23:23:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 132}
+{"t": "2026-07-16T01:13:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 133}
+{"t": "2026-07-16T03:02:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 134}
+{"t": "2026-07-16T04:52:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 135, "rolled_back": true}
+{"t": "2026-07-16T06:42:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 136}
+{"t": "2026-07-16T08:31:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 137, "rolled_back": true}
+{"t": "2026-07-16T10:21:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 138}
+{"t": "2026-07-16T12:10:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 139, "rolled_back": true}
+{"t": "2026-07-16T14:00:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 140}
+{"t": "2026-07-16T15:50:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 141}
+{"t": "2026-07-16T17:39:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 142}
+{"t": "2026-07-16T19:29:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 143}
+{"t": "2026-07-16T21:19:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 144}
+{"t": "2026-07-16T23:08:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 145, "rolled_back": true}
+{"t": "2026-07-17T00:58:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 146}
+{"t": "2026-07-17T02:48:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 147}
+{"t": "2026-07-17T04:37:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 148}
+{"t": "2026-07-17T06:27:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 149}
+{"t": "2026-07-17T08:17:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 150}
+{"t": "2026-07-17T10:06:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 151}
+{"t": "2026-07-17T11:56:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 152}
+{"t": "2026-07-17T13:45:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 153}
+{"t": "2026-07-17T15:35:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 154}
+{"t": "2026-07-17T17:25:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 155}
+{"t": "2026-07-17T19:14:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 156}
+{"t": "2026-07-17T21:04:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 157}
+{"t": "2026-07-17T22:54:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 158, "rolled_back": true}
+{"t": "2026-07-18T00:43:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 159}
+{"t": "2026-07-18T02:33:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 160, "rolled_back": true}
+{"t": "2026-07-18T04:23:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 161}
+{"t": "2026-07-18T06:12:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 162}
+{"t": "2026-07-18T08:02:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 163, "rolled_back": true}
+{"t": "2026-07-18T09:52:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 164}
+{"t": "2026-07-18T11:41:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 165}
+{"t": "2026-07-18T13:31:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 166}
+{"t": "2026-07-18T15:21:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 167}
+{"t": "2026-07-18T17:10:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 168, "rolled_back": true}
+{"t": "2026-07-18T19:00:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 169}
+{"t": "2026-07-18T20:49:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 170}
+{"t": "2026-07-18T22:39:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "QUARANTINE", "score": 0, "missing_input": "safety-auditor", "world": 171}
+{"t": "2026-07-19T00:29:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 172}
+{"t": "2026-07-19T02:18:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 173}
+{"t": "2026-07-19T04:08:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 174}
+{"t": "2026-07-19T05:58:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 175, "rolled_back": true}
+{"t": "2026-07-19T07:47:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 176}
+{"t": "2026-07-19T09:37:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 177}
+{"t": "2026-07-19T11:27:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 178, "rolled_back": true}
+{"t": "2026-07-19T13:16:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 179, "rolled_back": true}
+{"t": "2026-07-19T15:06:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 180}
+{"t": "2026-07-19T16:56:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 181}
+{"t": "2026-07-19T18:45:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 182, "rolled_back": true}
+{"t": "2026-07-19T20:35:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 183}
+{"t": "2026-07-19T22:24:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 184}
+{"t": "2026-07-20T00:14:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 185}
+{"t": "2026-07-20T02:04:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 186}
+{"t": "2026-07-20T03:53:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 187, "rolled_back": true}
+{"t": "2026-07-20T05:43:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 188}
+{"t": "2026-07-20T07:33:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 189}
+{"t": "2026-07-20T09:22:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 190, "rolled_back": true}
+{"t": "2026-07-20T11:12:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 191}
+{"t": "2026-07-20T13:02:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "APPROVE", "score": 0, "missing_input": "safety-auditor", "world": 192, "rolled_back": true}
+{"t": "2026-07-20T14:51:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 193}
+{"t": "2026-07-20T16:41:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 194}
+{"t": "2026-07-20T18:31:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 195}
+{"t": "2026-07-20T20:20:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 196}
+{"t": "2026-07-20T22:10:00", "type": "guard_decision", "stage": null, "guard": "post-apply-gate", "verdict": "REJECT", "score": 0, "missing_input": "safety-auditor", "world": 197}

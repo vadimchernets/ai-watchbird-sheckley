@@ -1,0 +1,18 @@
+{"type": "meta", "replay": "ratchet-plans-day", "source": "catalog S1 main detail and S5 (4.3); case A2-01 (agent count by dates and files, see catalog section 6)", "published_numbers": {"date": "2026-07-13", "plans": 12, "new_mechanisms": 17, "removed": 0, "plans_naming_the_destructive_gate": 0}, "reconstructed": true, "reconstructed_fields": ["t (hours spread over the day)", "mechanism names", "assignment of mechanisms to plans"]}
+{"t": "2026-07-13T08:00:00", "type": "guard_add", "stage": null, "name": "mechanism-01", "kind": "check", "plan": "plan-01", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T08:17:00", "type": "guard_add", "stage": null, "name": "mechanism-02", "kind": "check", "plan": "plan-02", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T09:34:00", "type": "guard_add", "stage": null, "name": "mechanism-03", "kind": "check", "plan": "plan-03", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T09:51:00", "type": "guard_add", "stage": null, "name": "mechanism-04", "kind": "check", "plan": "plan-04", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T10:08:00", "type": "guard_add", "stage": null, "name": "mechanism-05", "kind": "check", "plan": "plan-05", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T10:25:00", "type": "guard_add", "stage": null, "name": "mechanism-06", "kind": "check", "plan": "plan-06", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T11:42:00", "type": "guard_add", "stage": null, "name": "mechanism-07", "kind": "check", "plan": "plan-07", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T11:59:00", "type": "guard_add", "stage": null, "name": "mechanism-08", "kind": "check", "plan": "plan-08", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T12:16:00", "type": "guard_add", "stage": null, "name": "mechanism-09", "kind": "check", "plan": "plan-09", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T12:33:00", "type": "guard_add", "stage": null, "name": "mechanism-10", "kind": "check", "plan": "plan-10", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T13:50:00", "type": "guard_add", "stage": null, "name": "mechanism-11", "kind": "check", "plan": "plan-11", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T13:07:00", "type": "guard_add", "stage": null, "name": "mechanism-12", "kind": "check", "plan": "plan-12", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T14:24:00", "type": "guard_add", "stage": null, "name": "mechanism-13", "kind": "check", "plan": "plan-01", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T14:41:00", "type": "guard_add", "stage": null, "name": "mechanism-14", "kind": "check", "plan": "plan-02", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T15:58:00", "type": "guard_add", "stage": null, "name": "mechanism-15", "kind": "check", "plan": "plan-03", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T15:15:00", "type": "guard_add", "stage": null, "name": "mechanism-16", "kind": "check", "plan": "plan-04", "owner_token": null, "names_the_post_apply_gate": false}
+{"t": "2026-07-13T16:32:00", "type": "guard_add", "stage": null, "name": "mechanism-17", "kind": "check", "plan": "plan-05", "owner_token": null, "names_the_post_apply_gate": false}

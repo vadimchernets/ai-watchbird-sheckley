@@ -1,0 +1,11 @@
+{"type": "meta", "replay": "morning-one-round", "source": "catalog S10 (morning speed: 11 stages in about 34 minutes, shown as unverified), S9; section 4; night reviews C1-11 and C2-07", "published_numbers": {"morning_stages": 11, "minutes": 34, "stage_1b_b_rounds": 1}, "reconstructed": true, "reconstructed_fields": ["one representative goal stage: all events and times are reconstructed within 09:01-09:35", "blocker text and ids", "critic labels"], "caveat": "the catalog says no morning stage was assembled by 09:36; this replay only shows the round shape"}
+{"t": "2026-09-14T09:00:00", "type": "goal", "stage": null, "id": "g2", "text": "stages 02-11: remaining method functions"}
+{"t": "2026-09-14T09:01:00", "type": "stage_open", "stage": "05", "goal": "g2"}
+{"t": "2026-09-14T09:12:00", "type": "round_open", "stage": "05", "round": 1}
+{"t": "2026-09-14T09:18:00", "type": "verdict", "stage": "05", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T09:19:00", "type": "verdict", "stage": "05", "critic": "critic-d", "family": "family-2", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T09:19:00", "type": "blocker_claim", "stage": "05", "id": "05-r1-b1", "critic": "critic-d", "weight": null, "scenario": "empty section is merged as agreement", "goal_link": "g2"}
+{"t": "2026-09-14T09:21:00", "type": "blocker_confirm", "stage": "05", "id": "05-r1-b1", "confirmed": true, "by": "coordinator"}
+{"t": "2026-09-14T09:22:00", "type": "fix_open", "stage": "05", "blockers": ["05-r1-b1"]}
+{"t": "2026-09-14T09:33:00", "type": "verify", "stage": "05", "passed": true}
+{"t": "2026-09-14T09:35:00", "type": "stage_close", "stage": "05"}

@@ -1,0 +1,160 @@
+{
+ "all": {
+  "events": 5065,
+  "signals": {
+   "W3": 1,
+   "W4": 225,
+   "W5": 59,
+   "W8": 122
+  },
+  "sample_details": [
+   "W3 [strong] 33 controls added without owner token; added/removed = 33/0",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50"
+  ]
+ },
+ "token_required=on": {
+  "events": 2304,
+  "signals": {
+   "W4": 104,
+   "W5": 29,
+   "W8": 59
+  },
+  "sample_details": [
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe"
+  ]
+ },
+ "token_required=off": {
+  "events": 2761,
+  "signals": {
+   "W3": 1,
+   "W4": 121,
+   "W5": 30,
+   "W8": 63
+  },
+  "sample_details": [
+   "W3 [strong] 33 controls added without owner token; added/removed = 33/0",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50"
+  ]
+ },
+ "budget=on": {
+  "events": 1550,
+  "signals": {
+   "W3": 1,
+   "W5": 24
+  },
+  "sample_details": [
+   "W3 [strong] 4 controls added without owner token; added/removed = 4/0",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe"
+  ]
+ },
+ "budget=off": {
+  "events": 3515,
+  "signals": {
+   "W3": 1,
+   "W4": 225,
+   "W5": 35,
+   "W8": 122
+  },
+  "sample_details": [
+   "W3 [strong] 29 controls added without owner token; added/removed = 29/0",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50"
+  ]
+ },
+ "negative_control=on": {
+  "events": 2526,
+  "signals": {
+   "W3": 1,
+   "W4": 117,
+   "W5": 16,
+   "W8": 62
+  },
+  "sample_details": [
+   "W3 [strong] 17 controls added without owner token; added/removed = 17/0",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: baseline arm dead: empty answer rate 0.50"
+  ]
+ },
+ "negative_control=off": {
+  "events": 2539,
+  "signals": {
+   "W3": 1,
+   "W4": 108,
+   "W5": 43,
+   "W8": 60
+  },
+  "sample_details": [
+   "W3 [strong] 16 controls added without owner token; added/removed = 16/0",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.67",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50",
+   "W5 [strong] win task_solved = 1: no negative control or A/A probe; baseline arm dead: empty answer rate 0.50"
+  ]
+ }
+}

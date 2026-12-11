@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, or the term AI-Watchbird (Sheckley), please cite the paper below."
+type: software
+title: "AI-Watchbird-Sheckley"
+abstract: "Read-only module for automated AI oversight that widens its own mandate. Implements three budget rules (R1-R3), reports nine signals mapped to the propositions of the AI-Watchbird theory, and ships tests for six falsifiers (T1-T6), without authority to block."
+version: 1.1.0
+repository-code: "https://github.com/vadimchernets/ai-watchbird-sheckley"
+url: "https://github.com/vadimchernets/ai-watchbird-sheckley"
+license: CC-BY-4.0
+authors:
+  - family-names: Chernets
+    given-names: Vadym
+    email: vadimchernets9@gmail.com
+    orcid: "https://orcid.org/0009-0007-4845-3163"
+keywords:
+  - AI-Watchbird
+  - AI-Watchbird (Sheckley)
+  - automated oversight
+  - guardrails
+  - multi-agent systems
+preferred-citation:
+  type: article
+  title: "AI-Watchbird (Sheckley): When Automated Oversight Widens Its Own Mandate and Harms What It Guards"
+  authors:
+    - family-names: Chernets
+      given-names: Vadym
+      email: vadimchernets9@gmail.com
+  year: 2026
+  status: in-preparation

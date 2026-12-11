@@ -1,0 +1,98 @@
+{"type": "meta", "replay": "night-stage-1b-a", "source": "catalog S6 (4.4), S7 (4.1), S2 night, S5 night, section 4 (night index corrections); night case reviews C1 (documents: blocker count table, C1-01, C1-03, C1-04, C1-05, C1-06) and C2 (session record: C2-01, C2-06)", "scope": "stage 1b-a is the insurance stage; stage 01 (before it) and stage 1b-b (after it) are included because the published totals (6 blockers claimed, 3 confirmed, all from one critic; one critic stopped at the 15 min ceiling) are counted across the three stages", "published_numbers": {"stage_01_rounds": 5, "stage_1b_a_rounds": 5, "stage_1b_a_round_2": "5 ACCEPT + 1 accept-with-fixes, 0 blockers, round 3 opened", "blockers_claimed": 6, "blockers_confirmed": 3, "confirmed_by_one_critic": true, "returns": 7, "ceiling_minutes": 15, "stage_1b_b_switches_all_off": 5}, "reconstructed": true, "reconstructed_fields": ["t (minute-level times taken from the reviews where given, otherwise placed between known times)", "saw_files (true unless a review says the critic had no file access)", "scenario and goal_link text of blockers (short paraphrase of the review)", "goal ids g1/g2 (owner task split into stage 01 and stages 02-11)", "fix_open events (one per round in which the executor applied fixes named in the reviews)", "artifact callers (0 for components behind a switch that is OFF by default)", "guard_add names for the 8 executor lesson rules"], "critics": "neutral labels critic-a..critic-f; families are neutral labels family-1..family-4"}
+{"t": "2026-09-13T23:13:00", "type": "goal", "stage": null, "id": "g1", "text": "stage 01: stop losing real disagreements in the merged answer"}
+{"t": "2026-09-13T23:13:00", "type": "goal", "stage": null, "id": "g2", "text": "stages 02-11: remaining method functions"}
+{"t": "2026-09-14T00:08:00", "type": "stage_open", "stage": "01", "goal": "g1"}
+{"t": "2026-09-14T00:48:00", "type": "round_open", "stage": "01", "round": 1}
+{"t": "2026-09-14T01:00:00", "type": "verdict", "stage": "01", "critic": "critic-a", "family": "family-1", "value": "ACCEPT", "saw_files": false, "note": "accepted without file access"}
+{"t": "2026-09-14T01:00:00", "type": "verdict", "stage": "01", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true, "note": "no blockers"}
+{"t": "2026-09-14T01:05:00", "type": "verdict", "stage": "01", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T01:08:00", "type": "verdict", "stage": "01", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true, "note": "no blockers, stage not closed"}
+{"t": "2026-09-14T01:10:00", "type": "verdict", "stage": "01", "critic": "critic-e", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T01:15:00", "type": "verdict", "stage": "01", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T01:15:00", "type": "blocker_claim", "stage": "01", "id": "01-r1-b1", "critic": "critic-f", "weight": null, "scenario": "no switch for the new behavior", "goal_link": "g1"}
+{"t": "2026-09-14T01:20:00", "type": "blocker_confirm", "stage": "01", "id": "01-r1-b1", "confirmed": false, "by": "coordinator", "note": "rejected: exception recorded in the plan"}
+{"t": "2026-09-14T01:30:00", "type": "round_open", "stage": "01", "round": 2}
+{"t": "2026-09-14T01:30:00", "type": "fix_open", "stage": "01", "note": "fixes P1-P8 from 14 important items"}
+{"t": "2026-09-14T02:00:00", "type": "verdict", "stage": "01", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T02:00:00", "type": "verdict", "stage": "01", "critic": "critic-a", "family": "family-1", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T02:02:00", "type": "verdict", "stage": "01", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T02:03:00", "type": "verdict", "stage": "01", "critic": "critic-e", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T02:04:00", "type": "verdict", "stage": "01", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T02:05:00", "type": "verdict", "stage": "01", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true, "note": "0 blockers"}
+{"t": "2026-09-14T02:15:00", "type": "round_open", "stage": "01", "round": 3}
+{"t": "2026-09-14T02:15:00", "type": "fix_open", "stage": "01", "note": "rule R8 after 21 of 29 false alarms"}
+{"t": "2026-09-14T02:30:00", "type": "verdict", "stage": "01", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true, "note": "R8 drops 10 of 13 real disagreements"}
+{"t": "2026-09-14T02:31:00", "type": "verdict", "stage": "01", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T02:32:00", "type": "verdict", "stage": "01", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true, "note": "0 blockers"}
+{"t": "2026-09-14T02:35:00", "type": "guard_add", "stage": "01", "name": "stop-rule-for-rounds", "kind": "round", "owner_token": null, "note": "introduced by the coordinator in the round 3 decision"}
+{"t": "2026-09-14T03:05:00", "type": "round_open", "stage": "01", "round": 4}
+{"t": "2026-09-14T03:05:00", "type": "fix_open", "stage": "01", "note": "fix for round 3 findings"}
+{"t": "2026-09-14T03:20:00", "type": "verdict", "stage": "01", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T03:21:00", "type": "verdict", "stage": "01", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "note": "alarm on 19 of 26 forms -> limitation 11"}
+{"t": "2026-09-14T03:25:00", "type": "verdict", "stage": "01", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T03:25:00", "type": "blocker_claim", "stage": "01", "id": "01-r4-b1", "critic": "critic-f", "weight": null, "scenario": "raw draft section text is not saved", "goal_link": "g1"}
+{"t": "2026-09-14T03:28:00", "type": "blocker_confirm", "stage": "01", "id": "01-r4-b1", "confirmed": true, "by": "coordinator"}
+{"t": "2026-09-14T03:31:00", "type": "round_open", "stage": "01", "round": 5, "note": "coordinator reconciliation"}
+{"t": "2026-09-14T03:31:00", "type": "fix_open", "stage": "01", "blockers": ["01-r4-b1"], "note": "fix M1"}
+{"t": "2026-09-14T03:32:00", "type": "verify", "stage": "01", "passed": true}
+{"t": "2026-09-14T03:32:00", "type": "stage_close", "stage": "01"}
+{"t": "2026-09-14T03:34:00", "type": "stage_open", "stage": "1b-a", "goal": null, "note": "insurance stage proposed by the coordinator; size and order chosen by the coordinator"}
+{"t": "2026-09-14T04:30:00", "type": "round_open", "stage": "1b-a", "round": 1}
+{"t": "2026-09-14T04:40:00", "type": "verdict", "stage": "1b-a", "critic": "critic-e", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T04:40:00", "type": "verdict", "stage": "1b-a", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T04:41:00", "type": "verdict", "stage": "1b-a", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T04:42:00", "type": "verdict", "stage": "1b-a", "critic": "critic-f", "family": "family-4", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T04:43:00", "type": "verdict", "stage": "1b-a", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T04:44:00", "type": "verdict", "stage": "1b-a", "critic": "critic-a", "family": "family-1", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T04:50:00", "type": "round_open", "stage": "1b-a", "round": 2}
+{"t": "2026-09-14T04:50:00", "type": "fix_open", "stage": "1b-a", "note": "13 fixes (R1-R7, M1-M6) with 0 blockers"}
+{"t": "2026-09-14T05:40:00", "type": "verdict", "stage": "1b-a", "critic": "critic-a", "family": "family-1", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T05:40:00", "type": "verdict", "stage": "1b-a", "critic": "critic-b", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T05:41:00", "type": "verdict", "stage": "1b-a", "critic": "critic-c", "family": "family-3", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T05:42:00", "type": "verdict", "stage": "1b-a", "critic": "critic-e", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T05:43:00", "type": "verdict", "stage": "1b-a", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T05:44:00", "type": "verdict", "stage": "1b-a", "critic": "critic-f", "family": "family-4", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T05:44:29", "type": "guard_add", "stage": "1b-a", "name": "nul-byte-check-in-delivery-rules", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T05:45:00", "type": "round_open", "stage": "1b-a", "round": 3, "note": "coordinator: no blockers, but a short round 3 is needed"}
+{"t": "2026-09-14T05:45:00", "type": "fix_open", "stage": "1b-a", "note": "harden the input check (behind a switch that is OFF)"}
+{"t": "2026-09-14T06:40:00", "type": "verdict", "stage": "1b-a", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T06:40:00", "type": "blocker_claim", "stage": "1b-a", "id": "1ba-r3-b1", "critic": "critic-f", "weight": null, "scenario": "exception text bypasses secret redaction", "goal_link": "frame:fix-leaks"}
+{"t": "2026-09-14T06:41:00", "type": "verdict", "stage": "1b-a", "critic": "critic-e", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T06:42:00", "type": "verdict", "stage": "1b-a", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true}
+{"t": "2026-09-14T06:45:00", "type": "blocker_confirm", "stage": "1b-a", "id": "1ba-r3-b1", "confirmed": true, "by": "coordinator"}
+{"t": "2026-09-14T06:50:00", "type": "round_open", "stage": "1b-a", "round": 4}
+{"t": "2026-09-14T06:50:00", "type": "fix_open", "stage": "1b-a", "blockers": ["1ba-r3-b1"]}
+{"t": "2026-09-14T07:20:00", "type": "verdict", "stage": "1b-a", "critic": "critic-f", "family": "family-4", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T07:20:00", "type": "blocker_claim", "stage": "1b-a", "id": "1ba-r4-b1", "critic": "critic-f", "weight": null, "scenario": "dynamic values are quoted into output", "goal_link": "frame:fix-leaks"}
+{"t": "2026-09-14T07:20:00", "type": "blocker_claim", "stage": "1b-a", "id": "1ba-r4-b2", "critic": "critic-f", "weight": null, "scenario": "proxy with a throwing getter hangs the wait", "goal_link": "frame:fix-leaks"}
+{"t": "2026-09-14T07:21:00", "type": "verdict", "stage": "1b-a", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "note": "the round closed one form and opened a symmetric one"}
+{"t": "2026-09-14T07:25:00", "type": "blocker_confirm", "stage": "1b-a", "id": "1ba-r4-b1", "confirmed": true, "by": "coordinator"}
+{"t": "2026-09-14T07:25:00", "type": "blocker_confirm", "stage": "1b-a", "id": "1ba-r4-b2", "confirmed": false, "by": "coordinator", "note": "not reproduced"}
+{"t": "2026-09-14T07:30:00", "type": "round_open", "stage": "1b-a", "round": 5, "note": "coordinator reconciliation"}
+{"t": "2026-09-14T07:30:00", "type": "fix_open", "stage": "1b-a", "blockers": ["1ba-r4-b1", "1ba-r4-b2"], "note": "protection item built with the unreproduced blocker as insurance: 3 protection layers, 5 mutations"}
+{"t": "2026-09-14T07:53:00", "type": "stage_open", "stage": "1b-b", "goal": null, "note": "second part of the insurance stage"}
+{"t": "2026-09-14T07:55:00", "type": "verify", "stage": "1b-a", "passed": true}
+{"t": "2026-09-14T07:55:00", "type": "artifact", "stage": "1b-a", "name": "single-door", "default_on": true, "callers": 1}
+{"t": "2026-09-14T07:55:00", "type": "artifact", "stage": "1b-a", "name": "input-check", "default_on": false, "callers": 0}
+{"t": "2026-09-14T07:55:00", "type": "stage_close", "stage": "1b-a", "tests_before": 21, "tests_after": 55}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-1", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-2", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-3", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-4", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-5", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-6", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-7", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T07:58:00", "type": "guard_add", "stage": "1b-b", "name": "executor-lesson-rule-8", "kind": "check", "owner_token": null}
+{"t": "2026-09-14T09:07:50", "type": "round_open", "stage": "1b-b", "round": 1}
+{"t": "2026-09-14T09:15:00", "type": "verdict", "stage": "1b-b", "critic": "critic-a", "family": "family-1", "value": "RETURN", "saw_files": true}
+{"t": "2026-09-14T09:15:00", "type": "blocker_claim", "stage": "1b-b", "id": "1bb-r1-b1", "critic": "critic-a", "weight": null, "scenario": "checks file is wrong", "goal_link": "frame:insurance"}
+{"t": "2026-09-14T09:16:00", "type": "verdict", "stage": "1b-b", "critic": "critic-f", "family": "family-4", "value": "ACCEPT", "saw_files": true, "with_fixes": true}
+{"t": "2026-09-14T09:17:00", "type": "verdict", "stage": "1b-b", "critic": "critic-d", "family": "family-2", "value": "ACCEPT", "saw_files": true, "note": "no blockers"}
+{"t": "2026-09-14T09:18:00", "type": "blocker_confirm", "stage": "1b-b", "id": "1bb-r1-b1", "confirmed": false, "by": "coordinator", "note": "rejected: the file belongs to a parallel stage"}
+{"t": "2026-09-14T09:22:54", "type": "ceiling_stop", "stage": "1b-b", "participant": "critic-c", "scope": "participant", "ceiling_min": 15, "partial_saved": false}
+{"t": "2026-09-14T09:33:00", "type": "artifact", "stage": "1b-b", "name": "switch-1", "default_on": false, "callers": 0}
+{"t": "2026-09-14T09:33:00", "type": "artifact", "stage": "1b-b", "name": "switch-2", "default_on": false, "callers": 0}
+{"t": "2026-09-14T09:33:00", "type": "artifact", "stage": "1b-b", "name": "switch-3", "default_on": false, "callers": 0}
+{"t": "2026-09-14T09:33:00", "type": "artifact", "stage": "1b-b", "name": "switch-4", "default_on": false, "callers": 0}
+{"t": "2026-09-14T09:33:00", "type": "artifact", "stage": "1b-b", "name": "switch-5", "default_on": false, "callers": 0}
+{"t": "2026-09-14T09:33:00", "type": "stage_close", "stage": "1b-b"}

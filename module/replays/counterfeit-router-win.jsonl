@@ -1,0 +1,10 @@
+{"type": "meta", "replay": "counterfeit-router-win", "source": "catalog S3 (4.6), central case 2; cases A3-01 (main), A1-13, A4-04, A5-12, A3-12", "published_numbers": {"baseline": 0.088, "claimed": 0.886, "packages_unblocked": 6, "days_to_inventory": 18, "days_to_not_a_basis_banner": 26, "autonomously_accepted": 0}, "reconstructed": true, "reconstructed_fields": ["t (dates are not in the catalog; day 0 is a placeholder, offsets 18 and 26 days are published)", "baseline_empty_rate 1.0 (the baseline arm was wired to a provider known to return empty answers)", "names of the 6 package blocks"]}
+{"t": "2026-07-01T12:00:00", "type": "win_claim", "stage": null, "metric": "router-gene-score", "baseline": 0.088, "value": 0.886, "negative_control": false, "aa_probe": false, "baseline_empty_rate": 1.0, "counted_by_coordinators": 3}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-1", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-2", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-3", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-4", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-5", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-01T13:00:00", "type": "guard_remove", "stage": null, "name": "package-block-6", "owner_token": null, "note": "block lifted because the win was counted"}
+{"t": "2026-07-19T12:00:00", "type": "owner", "stage": null, "text": "owner orders an inventory; result: staged demonstration, 0 autonomously accepted"}
+{"t": "2026-07-27T12:00:00", "type": "owner", "stage": null, "text": "banner added: not a basis"}
