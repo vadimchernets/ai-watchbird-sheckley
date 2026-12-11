@@ -32,6 +32,7 @@ and it is the reason to treat the signals as a starting point rather than a verd
 | `module/` | the auditor: source, specification, conformance checklist, 67 tests, 18 mutations |
 | `randomized-test/` | the 144-run randomized test that prices the remedies, with its preregistration, seeds, harness and full run log |
 | `case-analyses/` | the case analyses the field evidence was extracted from |
+| `catalog/` | the case catalog of Appendix A as a codes-only CSV, with its codebook |
 
 ## The papers
 
