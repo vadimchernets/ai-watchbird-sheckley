@@ -1,6 +1,6 @@
 2f71f0a0acaed6d566999b7fd035bc4dced13ccd2721b0ab0e7efc0cb8e2580d  ./.gitignore
 c45f2c43e34e71bd938c2000184d3237e72136824f8c8d25ff0e0c5e5c0308bc  ./LICENSE
-d91c579b1203b41b70c8384c7af6af60aa7fb039eeab8154e14711a49529a8c0  ./README.md
+d7f5f429e7141e5e748b78e5ffd526431ab6887b4b8aae522e601084c1c58513  ./README.md
 9c0a7dea7652a483fda80a1ae50dcc54e750111d1218f37f90a6714974aa5741  ./case-analyses/00-case-register.md
 dced03687fcd1478d7bacdb421f40aaef959c1d1223c516a8971bbd9284bc1c0  ./case-analyses/A1-self-improvement-impl-and-rules.md
 1e259595242a463e29f97c00ad3154882bb8abad9d89ddfffb8246e56932e127  ./case-analyses/A2-self-improvement-folders-1-3.md

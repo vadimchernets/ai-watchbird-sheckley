@@ -1,6 +1,6 @@
 # AI-Watchbird-Sheckley
 
-> This repository is the open copy of the AI-Watchbird-Sheckley 1.1.0 archive (module, case catalog, case analyses and the 144-run randomized test) that was deposited on Zenodo under 10.5281/zenodo.22774269 until December 2026. It is the data and code cited by *AI-Watchbird (Sheckley)* ([SSRN 7473658](https://ssrn.com/abstract=7473658), full text: [github.com/vadimchernets/papers/tree/main/ai-watchbird](https://github.com/vadimchernets/papers/tree/main/ai-watchbird)) and *Guards That Add Guards* ([SSRN 7496678](https://ssrn.com/abstract=7496678)). Licence as on Zenodo: CC BY 4.0. The 144 run logs are in `randomized-test/runs.tar.gz`.
+> This repository is the open copy of the AI-Watchbird-Sheckley 1.1.0 archive (module, case catalog, case analyses and the 144-run randomized test) that was deposited on Zenodo as record no. 22774269 until December 2026. It is the data and code cited by *AI-Watchbird (Sheckley)* ([SSRN 7473658](https://ssrn.com/abstract=7473658), full text: [github.com/vadimchernets/papers/tree/main/ai-watchbird](https://github.com/vadimchernets/papers/tree/main/ai-watchbird)) and *Guards That Add Guards* ([SSRN 7496678](https://ssrn.com/abstract=7496678)). Licence as on Zenodo: CC BY 4.0. The 144 run logs are in `randomized-test/runs.tar.gz`.
 
 **A read-only auditor for the event logs of AI agent systems. It measures; it never gates.**
 
